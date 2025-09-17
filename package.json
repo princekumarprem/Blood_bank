@@ -1,0 +1,14 @@
+{
+  "name": "blood_bank",
+  "version": "1.0.0",
+  "description": "mern blood bank management",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "pkp",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
